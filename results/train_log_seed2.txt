@@ -1,0 +1,26 @@
+steps    40,000  success 20.9%  collision 66.2%
+steps    80,000  success 80.0%  collision 16.7%
+steps   120,000  success 85.7%  collision 14.0%
+steps   160,000  success 89.7%  collision 10.0%
+steps   200,000  success 95.3%  collision  4.3%
+steps   240,000  success 94.3%  collision  5.3%
+steps   280,000  success 93.3%  collision  6.7%
+steps   320,000  success 93.7%  collision  6.3%
+steps   360,000  success 94.3%  collision  5.7%
+steps   400,000  success 93.0%  collision  7.0%
+steps   440,000  success 95.7%  collision  4.3%
+steps   480,000  success 95.3%  collision  4.7%
+steps   520,000  success 95.0%  collision  5.0%
+steps   560,000  success 93.7%  collision  6.3%
+steps   600,000  success 93.7%  collision  6.3%
+steps   640,000  success 95.7%  collision  4.3%
+steps   680,000  success 96.3%  collision  3.7%
+steps   720,000  success 93.0%  collision  7.0%
+steps   760,000  success 93.7%  collision  6.0%
+steps   800,000  success 93.7%  collision  6.3%
+steps   840,000  success 94.0%  collision  6.0%
+steps   880,000  success 96.3%  collision  3.7%
+steps   920,000  success 98.3%  collision  1.7%
+steps   960,000  success 94.3%  collision  5.7%
+steps 1,000,000  success 97.0%  collision  3.0%
+Saved policy to results/ppo_nav_seed2.zip
